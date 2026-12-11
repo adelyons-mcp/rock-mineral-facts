@@ -1,0 +1,13 @@
+{
+  "name": "rock-mineral-facts",
+  "version": "1.0.0",
+  "description": "Rock and mineral facts, the kitchen-table test that tells two look-alikes apart, and handling safety. Free, no sign-in. By Adelyons (Rock Cabinet: Rock Identifier).",
+  "mcpServers": {
+    "mineralfacts": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/mineralfacts/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
